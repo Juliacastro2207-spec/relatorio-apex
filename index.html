@@ -1,0 +1,52 @@
+<!DOCTYPE HTML>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial scale=1.0">
+    <title>Relatório apex</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header>
+<h1>Relatório Apex</h1>
+</header>
+
+<main>
+    <form id="formRelatorio">
+        <label>Nome:</label><br>
+        <input type="text" id="nome"> <br><br>
+
+        <label>Idade:</label><br>
+        <input type="text" id="idade"> <br><br>
+
+        <label>Vidas:</label><br>
+        <input type="text" id="vidas"> <br><br>
+
+        <label>Plano:</label><br>
+        <input type="text" id="plano"> <br><br>
+
+        <label>Telefone:</label><br>
+        <input type="text" id="telefone"> <br><br>
+
+        <label>Email:</label><br>
+        <input type="text" id="email"> <br><br>
+
+        <label>Observação:</label><br>
+        <input type="text" id="observacao"> <br><br>
+
+        <button type="button" onclick="gerarRelatorio()">Gerar relátorio</button>
+
+
+    </form>
+
+    <hr>
+    <h2>Relatório final</h2>
+
+    <textarea id="relatorio" readonly rows="15"></textarea>
+    <button onclick="copiarRelatorio()">Copiar Relatótio</button>
+
+    <script src="script.js"></script>
+</body>
+</main>
+</html>
